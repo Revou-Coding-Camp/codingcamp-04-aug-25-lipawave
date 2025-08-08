@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="todo-app">
+            <h2>📝 Salwa To Do List</h2>
+            <div class="date-container">
+                <label for="date-input">Select Date:</label>
+                <input type="date" id="date-input">
+            </div>
+            
+            <div class="row">
+                <input type="text" id="input-box" placeholder="Write Here">
+                <button onclick="addTask()">Add</button>
+            </div>
+
+            <ul id="list-container">
+                </ul>
+            
+            <div class="filters">
+                <button onclick="filterTasks('all')">All</button>
+                <button onclick="filterTasks('active')">Active</button>
+                <button onclick="filterTasks('completed')">Completed</button>
+                <button onclick="deleteAllCompleted()">Delete Completed</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

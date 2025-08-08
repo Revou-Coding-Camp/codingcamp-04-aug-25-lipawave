@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: cursive;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(https://i.etsystatic.com/8549149/r/il/edf6e7/2181023710/il_1588xN.2181023710_sw4w.jpg );
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    height: 100svh;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.todo-app {
+    width: 100%;
+    max-width: 540px;
+    background-image:url(https://img.freepik.com/premium-vector/vector-gradient-background-with-pink-white-colors-vector-illustration_946657-1136.jpg);
+    background-size: cover;
+    padding: 40px 30px 70px;
+    border-radius: 15px;
+}
+
+.todo-app h2 {
+    color: palevioletred;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px;
+    font-size: 14px;
+}
+
+button {
+    border: 0;
+    outline: none;
+    padding: 16px 50px;
+    background: palevioletred;
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 50px;
+}
+
+ul li {
+    list-style: none;
+    font-size: 17px;
+    padding: 12px 8px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+    transition: background-color 0.3s;
+}
+
+ul li:hover {
+    background-color: #f0f0f0;
+}
+
+ul li::before {
+  content: '';
+  position: absolute;
+  background-image: url(https://png.pngtree.com/png-vector/20240705/ourmid/pngtree-virtual-location-pin-icon-gps-symbol-3d-render-digital-pointer-map-png-image_12859947.png);
+  background-size: cover;
+  background-position: center;
+  width: 24px;
+  height: 24px; 
+  top: 10px;
+ left: 8px;
+}
+ul li.checked {
+    color: #555;
+    text-decoration: line-through;
+}
+
+ul li.checked::before {
+    background-image: url(https://w7.pngwing.com/pngs/570/708/png-transparent-check-mark-computer-icons-symbol-miscellaneous-angle-text.png);
+}
+
+ul li span {
+    position: absolute;
+    right: 0;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    color: #555;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%;
+}
+
+ul li span:hover {
+    background: #555;
+    color: white;
+}
+
+/* --- Tambahan Styling untuk Fitur Baru --- */
+.date-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.date-container label {
+    font-size: 14px;
+    color: #555;
+    margin-right: 10px;
+}
+
+.date-container input[type="date"] {
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    outline: none;
+    cursor: pointer;
+}
+
+.date-container input[type="date"]:focus {
+    border-color: palevioletred;
+}
+
+.filters {
+    margin-top: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.filters button {
+    background: #e0e0e0;
+    color: #333;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.filters button:hover {
+    background: #ccc;
+}
